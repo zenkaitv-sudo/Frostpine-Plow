@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1422" />
+    <title>Frostpine Plow — Cozy 3D Snow-Plowing Game</title>
+    <meta name="description" content="A cozy 3D isometric snow-plowing game in a mountain town with keyboard driving, drift combos, shop upgrades, and playful sound effects." />
+    <meta property="og:title" content="Frostpine Plow — Cozy 3D Snow-Plowing Game" />
+    <meta property="og:description" content="Drive, drift, and clear snowy mountain streets in Frostpine Hollow. Earn coins, chain drift combos, and upgrade your snowplow." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root">
+      <!-- Boot screen; React replaces it as soon as the game UI mounts. -->
+      <div
+        style="position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font-family: system-ui, sans-serif; text-align: center"
+      >
+        <div style="color: #fff9ed; font-size: 30px; font-weight: 800; letter-spacing: 3px">FROSTPINE</div>
+        <div style="color: #f5b33d; font-size: 30px; font-weight: 800; letter-spacing: 5px">PLOW</div>
+        <div style="margin-top: 8px; color: #9fc2e3; font-size: 13px; font-weight: 600; letter-spacing: 2px">LOADING…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Frostpine Plow</string>
+    <string name="title_activity_main">Frostpine Plow</string>
+    <string name="package_name">com.frostpine.plow</string>
+    <string name="custom_url_scheme">com.frostpine.plow</string>
+</resources>

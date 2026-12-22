@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon background: dusk sky over snowy alpine peaks (full bleed, 108dp adaptive canvas). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sky -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="72"
+                android:startColor="#FF0F2238"
+                android:centerColor="#FF24507A"
+                android:endColor="#FF7FB0D9" />
+        </aapt:attr>
+    </path>
+
+    <!-- Falling snow -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M18.9,30a1.1,1.1 0,1 0,2.2 0a1.1,1.1 0,1 0,-2.2 0M33.2,22a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M85,34a1,1 0,1 0,2 0a1,1 0,1 0,-2 0M71.1,14a0.9,0.9 0,1 0,1.8 0a0.9,0.9 0,1 0,-1.8 0M51.3,20a0.7,0.7 0,1 0,1.4 0a0.7,0.7 0,1 0,-1.4 0M11.2,46a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M95.2,24a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M60.2,30a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M25.3,12a0.7,0.7 0,1 0,1.4 0a0.7,0.7 0,1 0,-1.4 0" />
+
+    <!-- Far peaks -->
+    <path
+        android:fillColor="#FF35618C"
+        android:pathData="M0,66L14,52L24,58L38,40L52,56L64,46L78,58L92,44L108,56L108,80L0,80Z" />
+
+    <!-- Snow caps -->
+    <path
+        android:fillColor="#FFE6F1FA"
+        android:pathData="M38,40L44.1,47L41.5,46L39,48L36.5,46L32.6,47ZM64,46L69.8,51L67.5,50.2L65.3,52L63,50.2L58,51ZM92,44L100,50L97.5,49L95,51L92.5,49L86,50ZM14,52L20.7,56L18.5,55.5L16.5,57L14.5,55.5L10,56Z" />
+
+    <!-- Near hills -->
+    <path
+        android:fillColor="#FF1E3F63"
+        android:pathData="M0,72Q18,63 36,68Q54,73 72,66Q90,60 108,67L108,84L0,84Z" />
+
+    <!-- Snowfield -->
+    <path
+        android:fillColor="#FFEEF5FB"
+        android:pathData="M0,72Q24,67 50,70Q78,73 108,68L108,108L0,108Z" />
+
+    <!-- Drift shadow -->
+    <path
+        android:fillColor="#FFD3E4F2"
+        android:pathData="M0,90Q30,86 60,90Q84,93 108,88L108,108L0,108Z" />
+</vector>

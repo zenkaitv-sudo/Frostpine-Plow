@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="18 18 72 72">
+  <!-- Frostpine Plow app icon: the launcher's adaptive-icon layers (android/app/src/main/res/drawable/
+       ic_launcher_background.xml + ic_launcher_foreground.xml) as one full-bleed square for store listings. -->
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="54" y1="0" x2="54" y2="72">
+      <stop offset="0" stop-color="#0F2238"/>
+      <stop offset="0.5" stop-color="#24507A"/>
+      <stop offset="1" stop-color="#7FB0D9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background: dusk sky over snowy alpine peaks -->
+  <path d="M0,0h108v108h-108z" fill="url(#sky)"/>
+  <path fill="#FFFFFF" fill-opacity="0.851" d="M18.9,30a1.1,1.1 0,1 0,2.2 0a1.1,1.1 0,1 0,-2.2 0M33.2,22a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M85,34a1,1 0,1 0,2 0a1,1 0,1 0,-2 0M71.1,14a0.9,0.9 0,1 0,1.8 0a0.9,0.9 0,1 0,-1.8 0M51.3,20a0.7,0.7 0,1 0,1.4 0a0.7,0.7 0,1 0,-1.4 0M11.2,46a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M95.2,24a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M60.2,30a0.8,0.8 0,1 0,1.6 0a0.8,0.8 0,1 0,-1.6 0M25.3,12a0.7,0.7 0,1 0,1.4 0a0.7,0.7 0,1 0,-1.4 0"/>
+  <path fill="#35618C" d="M0,66L14,52L24,58L38,40L52,56L64,46L78,58L92,44L108,56L108,80L0,80Z"/>
+  <path fill="#E6F1FA" d="M38,40L44.1,47L41.5,46L39,48L36.5,46L32.6,47ZM64,46L69.8,51L67.5,50.2L65.3,52L63,50.2L58,51ZM92,44L100,50L97.5,49L95,51L92.5,49L86,50ZM14,52L20.7,56L18.5,55.5L16.5,57L14.5,55.5L10,56Z"/>
+  <path fill="#1E3F63" d="M0,72Q18,63 36,68Q54,73 72,66Q90,60 108,67L108,84L0,84Z"/>
+  <path fill="#EEF5FB" d="M0,72Q24,67 50,70Q78,73 108,68L108,108L0,108Z"/>
+  <path fill="#D3E4F2" d="M0,90Q30,86 60,90Q84,93 108,88L108,108L0,108Z"/>
+
+  <!-- Foreground: the red Frostpine snowplow -->
+  <g transform="translate(54 54) scale(0.66) translate(-54 -54)">
+    <path fill="#000000" fill-opacity="0.2" d="M22,80a32,3.4 0,1 0,64 0a32,3.4 0,1 0,-64 0"/>
+    <path fill="#5B7A99" stroke="#18273A" stroke-width="2.6" stroke-linejoin="round" d="M16,48H40V68H14V50Q14,48 16,48Z"/>
+    <path fill="none" stroke="#46617D" stroke-width="1.6" stroke-linecap="round" d="M22,53V64M28,53V64M34,53V64"/>
+    <path fill="#F4F9FD" stroke="#18273A" stroke-width="2.2" stroke-linejoin="round" d="M14,50Q17,41 23,44Q27,38 32,42Q37,39 40,46L40,50Z"/>
+    <path fill="#233246" d="M12,66H86Q88,66 88,68V70Q88,72 86,72H12Q10,72 10,70V68Q10,66 12,66Z"/>
+    <path fill="#D94436" stroke="#18273A" stroke-width="2.6" stroke-linejoin="round" d="M40,68V36Q40,32 44,32H57Q60,32 61.6,34.8L67,45L79,47Q82,47.6 82,51V68Z"/>
+    <path fill="#F4B23C" d="M41.3,58H80.7V61H41.3Z"/>
+    <path fill="#9BD7F5" stroke="#18273A" stroke-width="1.8" stroke-linejoin="round" d="M44.5,36.5H56L61.5,45.5H44.5Z"/>
+    <path fill="#FFFFFF" fill-opacity="0.8" d="M47,38.5L50,38.5L48,43.5L45.8,43.5Z"/>
+    <path fill="none" stroke="#18273A" stroke-width="1.6" stroke-linecap="round" d="M49,51.5H54"/>
+    <path fill="#FFE08A" d="M79,51H82V55H79Z"/>
+    <path fill="#F4B23C" stroke="#18273A" stroke-width="1.8" stroke-linejoin="round" d="M47,32V29.5Q47,27.5 49,27.5H53Q55,27.5 55,29.5V32Z"/>
+    <path fill="#233246" d="M82,60H88V66H82Z"/>
+    <path fill="#F4B23C" stroke="#18273A" stroke-width="2.6" stroke-linejoin="round" d="M87,44L96,41Q99,60 96,80L87,80Q90,62 87,44Z"/>
+    <path fill="#1F2A37" stroke="#18273A" stroke-width="2.2" d="M21.5,71.5a8.5,8.5 0,1 0,17 0a8.5,8.5 0,1 0,-17 0M57.5,71.5a8.5,8.5 0,1 0,17 0a8.5,8.5 0,1 0,-17 0"/>
+    <path fill="#E8EFF6" d="M26.6,71.5a3.4,3.4 0,1 0,6.8 0a3.4,3.4 0,1 0,-6.8 0M62.6,71.5a3.4,3.4 0,1 0,6.8 0a3.4,3.4 0,1 0,-6.8 0"/>
+  </g>
+</svg>

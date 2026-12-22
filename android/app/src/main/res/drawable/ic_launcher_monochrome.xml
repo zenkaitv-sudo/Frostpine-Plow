@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ themed-icon layer: the snowplow silhouette (the launcher tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.66"
+        android:scaleY="0.66">
+
+        <!-- Hopper, chassis, beacon, plow arm and blade -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M14,50Q17,41 23,44Q27,38 32,42Q37,39 40,46V68H14ZM12,66H86Q88,66 88,68V70Q88,72 86,72H12Q10,72 10,70V68Q10,66 12,66ZM47,32V29.5Q47,27.5 49,27.5H53Q55,27.5 55,29.5V32ZM82,60H88V66H82ZM87,44L96,41Q99,60 96,80L87,80Q90,62 87,44Z" />
+
+        <!-- Cab with the window cut out -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M40,68V36Q40,32 44,32H57Q60,32 61.6,34.8L67,45L79,47Q82,47.6 82,51V68ZM44.5,36.5H56L61.5,45.5H44.5Z" />
+
+        <!-- Wheels with hubs cut out -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M20.4,71.5a9.6,9.6 0,1 0,19.2 0a9.6,9.6 0,1 0,-19.2 0ZM26.6,71.5a3.4,3.4 0,1 0,6.8 0a3.4,3.4 0,1 0,-6.8 0ZM56.4,71.5a9.6,9.6 0,1 0,19.2 0a9.6,9.6 0,1 0,-19.2 0ZM62.6,71.5a3.4,3.4 0,1 0,6.8 0a3.4,3.4 0,1 0,-6.8 0Z" />
+    </group>
+</vector>

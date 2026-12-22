@@ -1,0 +1,62 @@
+UPTODOWN DEVELOPER CONSOLE LISTING DETAILS
+==========================================
+
+Developer / Author: Zenkaimaster
+Nationality: India
+App Name: Frostpine Plow
+Package Name: com.frostpine.plow
+Operating System: Android
+Version: 1.0
+Version Code: 1
+Development Stage: Final Release
+Min SDK: 26 (Android 8.0)
+Max SDK: leave empty
+Orientation: Landscape
+Category: Games > Simulation
+PEGI: 3 (suggested; confirm the rating in the console)
+Country Restriction: none (worldwide)
+Supported Languages: English
+Official Website: leave empty unless you have a developer or game website
+
+License and distribution:
+- Distribution Model: Free
+- IAP: No
+- Subscription: No
+- Ads: No
+- License Type: Proprietary (default)
+
+Offline / Permissions: All game assets are bundled. No Internet permission; VIBRATE supports optional haptics.
+
+APK to upload:
+release/FrostpinePlow-1.0-uptodown.apk
+Build with: npm run android:release
+Signing certificate SHA-256: cd8cb52238b0bc43d483d42bc6db344c83c01bcc8b630e7ce96ec8acb48de150
+
+Visual assets:
+- Icon: store/uptodown/icon-512.png (512 x 512 PNG)
+- Screenshots: 1920 x 1080 PNG captures of the running game in Android touch emulation
+  1. store/uptodown/screenshots/01-home.png — Home screen and snowy town
+  2. store/uptodown/screenshots/02-world-map.png — The 20-town open world map
+  3. store/uptodown/screenshots/03-open-world-driving.png — Truck driving with touch controls
+  4. store/uptodown/screenshots/04-on-foot.png — On-foot exploration beside the truck
+  5. store/uptodown/screenshots/05-garage.png — Garage upgrades and truck preview
+  6. store/uptodown/screenshots/06-aurora.png — Night driving with aurora weather selected
+
+Short description (max 70 characters):
+Clear snowy roads, explore 20 towns, and help the villagers.
+
+Full description (minimum 50 words):
+Frostpine Plow is a cozy 3D snow-plowing adventure across 20 towns in one open world. Drive your red plow truck down snowy streets, clear the roads and chain drift combos. Park anywhere, step out and explore on foot in third- or first-person view, talk to villagers and bargain for your pay on everyday chores: deliver groceries, firewood and parcels, give rides, or clear their drifts.
+
+Discover alpine villages, harbors, canals and canyons through a day-and-night cycle and changing weather. Manage fuel, warmth, food and energy; refuel at garages and warm up at cafés. Upgrade your truck, unlock new paint jobs and gadgets like the salt spreader. Play classic Levels, Free Play, Race and Endless modes too. Simple touch controls are made for landscape play.
+
+The game runs offline. It has no ads, in-app purchases, account or gameplay tracking. Progress is saved in the app's private storage; Android's optional backup and device transfer features may copy it according to your device settings.
+
+What's new (version 1.0):
+First release.
+
+Submission notes:
+- Upload the signed release APK, not app-debug.apk.
+- Review the touch-emulated gameplay screenshots against the installed Android app before review.
+- Play the signed APK on a real Android device before submission. The connected phone's debug-signed 1.0 build works, but replacing it with the release APK would erase saved progress; the local emulator's graphics failure prevented release visual verification.
+- Future versions must keep the package name and signing key, and increase versionCode.
